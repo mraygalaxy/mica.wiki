@@ -82,7 +82,7 @@ in the USA all have one thing in common:
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/reader.jpg"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/reader.jpg"/>  
 
 
 
@@ -202,7 +202,7 @@ romanized words don't have pictures associated with them!
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/frustration.jpg"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/frustration.jpg"/>  
 
 
 
@@ -274,7 +274,7 @@ What does a foreigner in China do on a daily basis?
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/teacher.jpg"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/teacher.jpg"/>  
 
 
 
@@ -322,7 +322,7 @@ watch the most TV shows, too =).
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/bridgingthegap.jpg"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/bridgingthegap.jpg"/>  
 
 
 
@@ -362,7 +362,7 @@ foreign English speaker would experience in the USA.
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/smile.jpg"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/smile.jpg"/>  
 
 
 
@@ -422,7 +422,7 @@ or even an e-book) in UTF-8 encoded format.
 
 
 
-<img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/upload.png"/>  
+# <img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/upload.png"/>  
 
 
 
@@ -478,7 +478,7 @@ section:
 
 
 
-<img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/uploaded.png"/>  
+# <img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/uploaded.png"/>  
 
 
 
@@ -550,7 +550,7 @@ translation. (Multiple stories can be translated in parallel).
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/translating.png"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/translating.png"/>  
 
 
 
@@ -586,7 +586,7 @@ Pinyin-to-character pronunciations, so be patient.
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/translated.png"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/translated.png"/>  
 
 
 
@@ -610,7 +610,7 @@ to indicate the next steps you have to take in the story:
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/notreviewed.png"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/notreviewed.png"/>  
 
 
 
@@ -698,7 +698,7 @@ friend to "review" their newly uploaded story in this mode:
 
 
 
-<img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/viewmode.png"/>  
+# <img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/viewmode.png"/>  
 
 
 
@@ -858,7 +858,7 @@ to come later.
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/definition.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/definition.png"/>  
 
 
 
@@ -902,7 +902,7 @@ will appear. Let's first start with a "green" word:
 
 
 
-<img width='40%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/polysimple1.png"/>  
+# <img width='40%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/polysimple1.png"/>  
 
 
 
@@ -974,7 +974,7 @@ the correct word is 'inside':
 
 
 
-<img width='40%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/polysimple.png"/>  
+# <img width='40%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/polysimple.png"/>  
 
 
 
@@ -1018,7 +1018,7 @@ MICA:
 
 
 
-<img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/polysimple2.png"/>  
+# <img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/polysimple2.png"/>  
 
 
 
@@ -1074,7 +1074,7 @@ Finally, let's take a look at "red" words, as in the word 'zhī' (只):
 
 
 
-<img width='40%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/polysimple3.png"/>  
+# <img width='40%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/polysimple3.png"/>  
 
 
 
@@ -1158,7 +1158,7 @@ different story:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/badgroup.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/badgroup.png"/>  
 
 
 
@@ -1214,7 +1214,7 @@ the characters themselves:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/badselected.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/badselected.png"/>  
 
 
 
@@ -1234,7 +1234,7 @@ the top of the page and wait for the online translation to complete:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/instantclick.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/instantclick.png"/>  
 
 
 
@@ -1254,7 +1254,7 @@ the individual characters in pieces and return an instant result:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/instant.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/instant.png"/>  
 
 
 
@@ -1302,7 +1302,7 @@ Then at the top of the page, select "Re-group" =&gt; "Split Word Apart":
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/splitselect.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/splitselect.png"/>  
 
 
 
@@ -1322,7 +1322,7 @@ word apart into its constituent characters:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/splitconfirm.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/splitconfirm.png"/>  
 
 
 
@@ -1338,7 +1338,7 @@ Which then results in reloading the story with the correct elements:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/splitfinish.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/splitfinish.png"/>  
 
 
 
@@ -1362,7 +1362,7 @@ following example:
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergebad.png"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergebad.png"/>  
 
 
 
@@ -1386,7 +1386,7 @@ which instantly translates as "when" (an extension of the word 'time'):
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergeinstant.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergeinstant.png"/>  
 
 
 
@@ -1406,7 +1406,7 @@ individual characters and then selecting: "Re-Group" =&gt; "Merge Characters":
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergetry.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergetry.png"/>  
 
 
 
@@ -1422,7 +1422,7 @@ After confirming that you really want to merge them together:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergeconfirm.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergeconfirm.png"/>  
 
 
 
@@ -1438,7 +1438,7 @@ The characters in the story will then read as:
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergecomplete.png"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/mergecomplete.png"/>  
 
 
 
@@ -1490,7 +1490,7 @@ the software:
 
 
 
-<img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/regroupsummary.png"/>  
+# <img width='70%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/regroupsummary.png"/>  
 
 
 
@@ -1586,7 +1586,7 @@ it will appear in the "Reading" section:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/reviewed.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/reviewed.png"/>  
 
 
 
@@ -1606,7 +1606,7 @@ You will now see a complete view of the reviewed story.
 
 
 
-<img width='90%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/reading.png"/>  
+# <img width='90%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/reading.png"/>  
 
 
 
@@ -1666,7 +1666,7 @@ the most commonly early-learned words in Chinese:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/memorizing.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/memorizing.png"/>  
 
 
 
@@ -1718,7 +1718,7 @@ hidden:
 
 
 
-<img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/memorized.png"/>  
+# <img width='50%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/memorized.png"/>  
 
 
 
@@ -1754,7 +1754,7 @@ useful tracking information:
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/engprogress.png"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/engprogress.png"/>  
 
 
 
@@ -1874,7 +1874,7 @@ and the better you become!
 
 
 
-<img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/trophy.jpg"/>  
+# <img width='30%' src="https://raw.githubusercontent.com/hinesmr/mica/master/serve/images/trophy.jpg"/>  
 
 
 
