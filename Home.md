@@ -31,6 +31,7 @@ But it's not fair, why?
 
 
 
+<div style='font-size: 1200%'>汉字</div>
 
 
 
@@ -182,11 +183,13 @@ As you can see from the "Legend" on the side, MICA classifies
 character groups into words and then analyzes each word in
 different ways:
 
+<div style='font-weight: bold; color: blue; display: inline'>Blue words</div> only have a single sound and single meaning, and by
 clicking on them you will see the English translation of the word 
 after the story was processed. For the reviewer, it is not necessary to
 spend to much time correcting these words as they are NOT Polyphomes
 and their translations (both pinyin and English) already accurate.
 
+<div style='font-weight: bold; color: green; display: inline'>Green words</div> only have a single sound but have different English
 meanings. Technically, they are not polyphomes, but they are treated
 as fuzzy, because they have different meanings. The language learner will
 not inadvertently learn the wrong sound (safe), but may inadvertently learn
@@ -194,12 +197,14 @@ the wrong meaning. However, even if the wrong meaning is memorized without
 a proper review by a native speaker, the incorrect meaning will immediately
 become obvious in context as the meaning will likely not make much sense.
 
+<div style='font-weight: bold; color: red; display: inline'>Red words</div> are polyphomes that have both several different sounds
 as well as English translations. These words need special attention by 
 the reviewer so that the language learner does memorize the wrong tone. 
 Eventually, more advanced learners can perform these reviews by oneself
 because they will be able to select the correct English translation paired
 with the correct tone by reading in context.
 
+<div style='font-weight: bold; color: black; display: inline'>Black words</div> are polyphomes that have a "history" of being wrong
 because they were previously reviewed and corrected in the past across
 the entire story database. MICA automatically recognizes these words upon 
 new translations and assigns percentages to figure out which polyphomes
