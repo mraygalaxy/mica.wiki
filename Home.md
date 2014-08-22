@@ -6,7 +6,7 @@
 <li><a href='#usage'>How to use this software</a></li>
 <li><a href='#review'>Review Mode</a></li>
 <li><a href='#editing'>Editing Mode</a></li>
-<li><a href='#reading'>Reading Mode</a></li>
+<li><a href='#reading'>Reading Mode</a> (The most important mode)</li>
 </ol>
 
 MICA is a language-learning memory-assisted software program
